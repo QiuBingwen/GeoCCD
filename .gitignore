@@ -1,0 +1,13 @@
+/data/
+/output/
+/outputs/
+/checkpoints/
+/wandb/
+/.idea/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.pth
+*.ckpt
+*.log
+.env
